@@ -6,7 +6,7 @@ softdepend: [Geyser-Spigot, floodgate]
 commands:
   convertfood:
     description: Ubah item di tangan menjadi makanan
-    usage: "/convertfood <nutrition 0-20> [effect[:level]|-] [durasi_detik] <nama...>"
+    usage: "/convertfood nutrition 0-20 effect duration name"
     permission: convertfood.used
 permissions:
   convertfood.used:
