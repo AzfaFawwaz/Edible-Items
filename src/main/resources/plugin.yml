@@ -1,0 +1,14 @@
+name: EdibleItems
+version: 1.0.0
+main: id.edibleitems.EdibleItems
+api-version: '26.3'
+softdepend: [Geyser-Spigot, floodgate]
+commands:
+  convertfood:
+    description: Ubah item di tangan menjadi makanan
+    usage: "/convertfood <nutrition 0-20> [effect[:level]|-] [durasi_detik] <nama...>"
+    permission: convertfood.used
+permissions:
+  convertfood.used:
+    description: Boleh memakai /convertfood
+    default: op
